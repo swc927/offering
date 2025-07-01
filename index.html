@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offering Name List Generator</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+
+
+  <h1 style="text-align: center; margin-top: 40px; font-size: 32px; letter-spacing: 1px;">
+    Offering Name List Generator
+  </h1>
+
+  <p style="text-align: center; font-size: 18px; color: #555;">
+    Automatically arrange and style donor names in a 3×3 layout for print or digital display
+  </p>
+
+  <div class="form-wrapper">
+    <div class="upload-group">
+      <label for="bgUpload">Upload Background Image</label>
+      <input type="file" id="bgUpload" accept="image/*" />
+    </div>
+
+
+
+    <textarea id="input" placeholder="Enter names for each offering label, tab-separated.&#10;Example:&#10;M01&#09;Tan Ah Kow&#10;Tan Swee Ling&#10;M02&#09;Lim Beng Hock"></textarea>
+
+    <div class="button-group">
+      <button onclick="generate()">Generate</button>
+      <button onclick="exportToPDF()">Download PDF</button>
+    </div>
+  </div>
+
+
+  <div id="preview-wrapper">
+    <div id="output"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
